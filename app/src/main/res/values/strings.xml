@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="a11y_desc">Lets JARVIS press the Send button in WhatsApp after it types your message. It only works inside WhatsApp.</string>
+    <string name="a11y_control_desc">Lets JARVIS press Home/Back, lock the screen, take a screenshot and open the power menu when you ask by voice. It does not read your screen.</string>
+</resources>
